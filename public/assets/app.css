@@ -1,0 +1,130 @@
+
+/* === Thème AsiNat === */
+:root {
+  --bg-nature: #FAF6ED;   /* beige (fond global) */
+  --green: #1e7d3f;       /* vert principal boutons/nav/footer */
+  --green-dark: #176435;  /* vert plus sombre (hover) */
+  --green-soft: #EAF5EC;  /* vert très clair (optionnel si besoin plus tard) */
+}
+
+/* Fond global */
+html, body { background-color: var(--bg-nature) !important; }
+
+/* Ajustement Bootstrap */
+.bg-light { background-color: var(--bg-nature) !important; }
+
+/* =========================
+   NAVBAR & FOOTER FONCÉS
+   ========================= */
+.nav-strong {
+  background-color: var(--green) !important;
+}
+.nav-strong .nav-link {
+  color: #fff !important;
+  font-weight: 500;
+  font-size: 1.1rem; /* un peu plus gros */
+}
+.nav-strong .nav-link:hover {
+  color: #d4f8dd !important; /* vert clair au survol */
+}
+.nav-strong .navbar-brand {
+  color: #fff !important;
+  font-weight: 600;
+  font-size: 1.2rem;
+}
+.navbar-toggler-icon {
+  filter: invert(100%); /* icône burger blanche */
+}
+
+/* Centrer les liens de la nav sur mobile ET agrandir */
+#mainNav .navbar-nav {
+  text-align: center;
+}
+#mainNav .nav-item {
+  margin: 0.5rem 0; /* espace vertical sur mobile */
+}
+
+/* FOOTER */
+.footer-strong {
+  background-color: var(--green) !important;
+  color: #fff;
+}
+.footer-strong a { color: #fff; }
+.footer-strong a:hover { color: #d4f8dd; }
+
+/* =========================
+   BOUTONS
+   ========================= */
+.btn-success {
+  background-color: var(--green);
+  border-color: var(--green);
+}
+.btn-success:hover {
+  background-color: var(--green-dark);
+  border-color: var(--green-dark);
+}
+.btn-outline-success {
+  color: var(--green);
+  border-color: var(--green);
+}
+.btn-outline-success:hover {
+  color: #fff;
+  background-color: var(--green);
+  border-color: var(--green);
+}
+
+/* =========================
+   CARTES / BLOCS
+   ========================= */
+.card, .hero-card, .box {
+  background-color: #fff;
+}
+/* Badge rond derrière l'icône */
+.icon-badge{
+  width: 84px;
+  height: 84px;
+  border-radius: 50%;
+  margin: 0 auto;                    /* centre le badge */
+  background: #EAF5EC;               /* vert très clair */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.06),
+              inset 0 0 0 1px rgba(30,125,63,0.08);
+}
+
+/* Image icône : même taille partout */
+.icon-img{
+  width: 344px;        /* tu peux passer à 48/52 si tu veux plus grand */
+  height: 344px;
+  object-fit: contain;
+  display: block;
+}
+
+/* Optionnel : harmonise les titres des cartes */
+.card .card-title{
+  font-weight: 600;
+  color: #176435;     /* vert foncé */
+}
+
+
+
+
+  /* un mini style pour la touche “AsiNat”*/
+  body {
+    background-color: var(--bg-red);
+  }
+
+  .brand { color:#1e7d3f; }
+  .hero-soft {
+    background: linear-gradient(180deg, #f3faf5 0%, #ffffff 100%);
+  } 
+  .icon-badge {
+    width:144px;height:144px;
+    border-radius: 18px;
+    background:#ecf7ef;
+    display:flex;align-items:center;justify-content:center;
+    box-shadow: 0 2px 10px rgba(0,0,0,.04);
+  }
+  .icon-badge img { max-width:96px; max-height:96px; }
+

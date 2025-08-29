@@ -1,0 +1,1 @@
+# propriétés privées + getters/setters (style entités)

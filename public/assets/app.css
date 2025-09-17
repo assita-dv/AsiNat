@@ -2,7 +2,7 @@
 /* === Thème AsiNat === */
 :root {
   --bg-nature: #FAF6ED;   /* beige (fond global) */
-  --green: #1e7d3f;       /* vert principal boutons/nav/footer */
+  --green:  #5a6a60;       /* vert principal boutons/nav/footer #1e7d3f #1f5733 #73887a*/
   --green-dark: #176435;  /* vert plus sombre (hover) */
   --green-soft: #EAF5EC;  /* vert très clair (optionnel si besoin plus tard) */
 }
@@ -42,7 +42,18 @@ html, body { background-color: var(--bg-nature) !important; }
 }
 #mainNav .nav-item {
   margin: 0.5rem 0; /* espace vertical sur mobile */
+
 }
+
+/* footer et header */
+html, body { height: 100%; }
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+main { flex: 1 0 auto; }
+footer { margin-top: auto; }
 
 /* FOOTER */
 .footer-strong {
@@ -122,9 +133,14 @@ html, body { background-color: var(--bg-nature) !important; }
   .icon-badge {
     width:144px;height:144px;
     border-radius: 18px;
-    background:#ecf7ef;
+    background: #ecf7ef/*#ededc5*/;
     display:flex;align-items:center;justify-content:center;
     box-shadow: 0 2px 10px rgba(0,0,0,.04);
   }
   .icon-badge img { max-width:96px; max-height:96px; }
 
+
+
+.header-boutique{
+background: url(/public/assets/images/test.jpg);
+}

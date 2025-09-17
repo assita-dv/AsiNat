@@ -11,14 +11,3 @@ class HomeController
     }
 }
 
-/*
-<?php
-// src/Controller/HomeController.php
-namespace App\Controller;
-
-class HomeController {
-    public function index(): void {
-        header('Location: /AsiNat/public/pathologies'); // adapte si ton dossier diffère
-        exit;
-    }
-}*/

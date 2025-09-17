@@ -8,6 +8,8 @@
 
   <!-- Bootstrap -->
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+
 <link rel="stylesheet" href="/public/assets/app.css">
 
   <!-- Ton CSS -->
@@ -30,7 +32,7 @@
     </button>
     <div id="mainNav" class="collapse navbar-collapse">
    <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
-           <li class="nav-item"><a class="nav-link text-white" href="index.php?r=pathologies">Accueil </a></li>
+           <li class="nav-item"><a class="nav-link text-white" href="index.php?r=home">Accueil </a></li>
         <li class="nav-item"><a class="nav-link text-white" href="index.php?r=pathologies">Pathologies</a></li>
         <li class="nav-item"><a class="nav-link text-white" href="index.php?r=boutique">Boutique</a></li>
         <li class="nav-item">
@@ -49,7 +51,7 @@
 
 
    <!-- FOOTER -->
-<footer class="footer-strong py-4 border-0 mt-auto">
+<footer class="footer-strong py-4 border-0 mt-auto"> 
   <div class="container small d-flex flex-wrap gap-2 justify-content-between align-items-center text-white">
     <div class="d-flex align-items-center gap-2">
       <img src="/public/assets/images/logo-asinat.png" alt="AsiNat" height="18">
@@ -61,7 +63,26 @@
 
   <!-- FOOTER -->
 
+<script>
+  // Active les popovers présents sur la page
+  document.addEventListener('DOMContentLoaded', function () {
+    document.querySelectorAll('[data-bs-toggle="popover"]').forEach(function (el) {
+      new bootstrap.Popover(el);
+    });
+  });
+
+  // Si tu changes d’onglet, on ré-active au cas où le DOM bouge
+  document.addEventListener('shown.bs.tab', function () {
+    document.querySelectorAll('[data-bs-toggle="popover"]').forEach(function (el) {
+      if (!bootstrap.Popover.getInstance(el)) new bootstrap.Popover(el);
+    });
+  });
+</script>
+
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
+
+
+

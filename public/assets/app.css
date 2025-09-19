@@ -144,3 +144,9 @@ footer { margin-top: auto; }
 .header-boutique{
 background: url(/public/assets/images/test.jpg);
 }
+
+.tab-pane {
+      scroll-margin-top: 80px; /* adapte la valeur si ton header est plus haut */
+}
+
+.tab-pane { scroll-margin-top: 80px; }

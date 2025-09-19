@@ -1,20 +1,20 @@
 <?php
 namespace App\Controller;
 
+use App\Security\Auth;                // <— IMPORTANT
+use App\Repository\PathologieRepository;
 use PDO;
 
 class AuthController
 {
     public function __construct(private PDO $pdo) {}
 
-    public function showLogin(): void
-    {
+    public function showLogin(): void {
         $error = null;
         require __DIR__ . '/../../views/admin/login.php';
     }
 
-    public function login(): void
-    {
+    public function login(): void {
         session_start();
         $email = trim($_POST['email'] ?? '');
         $pass  = $_POST['password'] ?? '';
@@ -30,16 +30,14 @@ class AuthController
                 'role' => $user['role'],
             ];
             session_regenerate_id(true);
-            header('Location: index.php?r=admin.dashboard');
-            exit;
+            header('Location: index.php?r=admin_pathologies'); exit;
         }
 
         $error = "Identifiants invalides.";
         require __DIR__ . '/../../views/admin/login.php';
     }
 
-    public function logout(): void
-    {
+    public function logout(): void {
         session_start();
         $_SESSION = [];
         if (ini_get('session.use_cookies')) {
@@ -47,7 +45,6 @@ class AuthController
             setcookie(session_name(), '', time()-42000, $p['path'], $p['domain'], $p['secure'], $p['httponly']);
         }
         session_destroy();
-        header('Location: index.php?r=admin.login');
-        exit;
+        header('Location: index.php?r=admin_login'); exit;
     }
 }

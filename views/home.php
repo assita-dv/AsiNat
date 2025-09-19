@@ -21,7 +21,7 @@ ob_start();
         <a href="index.php?r=pathologies" class="btn btn-success btn-lg">Voir les pathologies</a>
           
        <!-- <a href="index.php?r=pathologies" class="btn btn-success btn-lg">Voir les pathologies</a>-->
-        <a href="/AsiNat/public/index.php?r=boutique" class="btn btn-outline-success btn-lg">Boutique (vitrine)</a>
+        <a href="index.php?r=boutique" class="btn btn-outline-success btn-lg">Boutique (vitrine)</a>
         </div>
       </div>
 

@@ -53,6 +53,8 @@ ob_start();
           $imgWeb = 'assets/images/pathologies/_default.png';
       }
     ?>
+
+    
     <div class="col">
       <div class="card h-100 shadow-sm border-0">
         <div class="card-body text-center">

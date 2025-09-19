@@ -64,45 +64,46 @@ class BoutiqueController
                 'url_fiche' => '#'
             ],
             [
-                'titre' => "Infusion détente nuit",
-                'categorie' => 'Infusions',
-                'slug_cat' => 'infusions',
-                'description_courte' => 'Tilleul, camomille, verveine — rituel relaxant du soir.',
-                'prix' => 8.90,
-                'image' => 'assets/images/infusions-B.jpg',
-                'badge' => '',
-                'url_fiche' => '#'
-            ],
-            [
-                'titre' => "Curcuma (poudre premium)",
-                'categorie' => 'Épices et superaliments',
-                'slug_cat' => 'epices',
-                'description_courte' => 'Curcuminoïdes élevées, idéales anti-inflammatoires (avec poivre noir).',
-                'prix' => 6.50,
-                'image' => 'assets/images/curcuma-B.jpg',
-                'badge' => 'Sale',
-                'url_fiche' => '#'
-            ],
-            [
-                'titre' => "Graines de lin moulues",
-                'categorie' => 'Épices et superaliments',
-                'slug_cat' => 'epices',
-                'description_courte' => 'Fibres + oméga-3, parfait pour transit et peau.',
-                'prix' => 5.20,
-                'image' => 'assets/images/grains-lin-B.jpg',
-                'badge' => '',
-                'url_fiche' => '#'
-            ],
-            [
-                'titre' => "E-book Recettes par pathologie",
-                'categorie' => 'Livres électroniques',
-                'slug_cat' => 'ebooks',
-                'description_courte' => 'Sélection de recettes adaptées (diabète, HTA, etc.).',
-                'prix' => 9.90,
-                'image' => 'assets/images/ebook-B.jpg',
-                'badge' => '',
-                'url_fiche' => '#'
-            ],
+            'titre' => "Miel d’eucalyptus (250g)",
+            'categorie' => 'Produits naturels',
+            'slug_cat' => 'produits-naturels',
+            'description_courte' => "Apaisant gorge & immunité, non chauffé.",
+            'prix' => 7.90,
+            'image' => 'assets/images/miel-eucalyptus.jpg',
+            'badge' => '',
+            'url_fiche' => '#'
+           ],
+           [
+            'titre' => "Tisane foie léger (detox douce)",
+            'categorie' => 'Infusions',
+            'slug_cat' => 'infusions',
+            'description_courte' => "Romarin, pissenlit, citron — après repas copieux.",
+            'prix' => 8.20,
+            'image' => 'assets/images/tisane-detox.jpg',
+            'badge' => '',
+            'url_fiche' => '#'
+        ],
+        [
+         'titre' => "Huile d’olive vierge extra (500ml)",
+         'categorie' => 'Épicerie saine',
+         'slug_cat' => 'epicerie',
+         'description_courte' => "Pression à froid, riche en polyphénols.",
+         'prix' => 9.50,
+         'image' => 'assets/images/huile-olive.jpg',
+         'badge' => 'Nouveau',
+         'url_fiche' => '#'
+        ],
+         [
+         'titre' => "Farine d’avoine complète (1kg)",
+         'categorie' => 'Épicerie saine',
+         'slug_cat' => 'epicerie',
+         'description_courte' => "Fibres & IG modéré — parfait pour petits-déjeuners.",
+         'prix' => 4.90,
+         'image' => 'assets/images/farine-avoine.jpg',
+         'badge' => '',
+         'url_fiche' => '#'
+         ],
+
         ];
 
         $produits = array_values(array_filter($all, function ($p) use ($slug) {
